@@ -1,0 +1,29 @@
+# Build output
+/server
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+*.exe
+
+# Debug symbols (macOS)
+*.dSYM/
+
+# Dependency files
+*.d
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/*
+!.vscode/tasks.json
+*.swp
+*~
+
+# Core dumps / logs
+core
+core.*
+*.log
